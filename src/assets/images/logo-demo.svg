@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Logo fictício Doce Aurora">
+  <circle cx="100" cy="100" r="96" fill="#F6E7E2" stroke="#8A4A41" stroke-width="4"/>
+  <circle cx="100" cy="100" r="80" fill="none" stroke="#C88A84" stroke-width="1.5"/>
+  <text x="100" y="116" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#522923">DA</text>
+  <text x="100" y="146" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#8A4A41">DOCE AURORA</text>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Tortas Doce Aurora",
+  "description": "Painel sofisticado e moderno para encomenda personalizada de tortas artesanais, rastreamento em tempo real e atendimento concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
